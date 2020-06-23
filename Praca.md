@@ -10,4 +10,9 @@
 - gdy strona jest gotowa dodajemy nowy pull request
 - zmieniamy gałąź na ```master```
 
+## Strona
+- tworzymy katalog dla strony (np: ```administracja/liczniki/terminyRozliczen```)
+- tworzymy plik ```index.md``` - piszemy w [Markdown](https://guides.github.com/features/mastering-markdown/) z nagłówkiem ```Jekyll```
+- obrazki umieszczamy w katalogu
+
     
