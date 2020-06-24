@@ -19,3 +19,5 @@
   - uruchamiamy terminal i wpisujemy:
     - ```gem install bundler```
     - ```bundle install```
+    - git config --global user.name ```swoje imię i nazwisko```
+    - git config --global credential.helper wincred
