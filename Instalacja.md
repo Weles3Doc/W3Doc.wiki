@@ -20,4 +20,5 @@
     - ```gem install bundler```
     - ```bundle install```
     - git config --global user.name ```swoje imię i nazwisko```
+    - git config --global user.email ```swój mail@e-adm.pl```
     - git config --global credential.helper wincred
